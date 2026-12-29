@@ -14,13 +14,21 @@ I'm a third-year Statistics and Data Science student at **Narxoz University**. I
 
 [Read our paper](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/paper/paper_final.pdf) · [Explore the results](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/data/processed/metrics_summary.csv) · [Reproduce the analysis](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/run_all.py)
 
-### [Customer churn prediction and segmentation](https://github.com/ShakenbaevD/Shakenbayev_ML_task_6)
+### [Customer churn prediction and segmentation](https://github.com/ShakenbaevD/telecom-customer-analytics)
 
-**Which customers should a retention team contact first?** I trained a random forest to rank customers by churn risk. On a holdout set of 1,200 customers, **62 of the 120** ranked highest actually left the service (**51.67% precision at 10%**).
+**Which customers should a retention team contact first?** In my original analysis, **62 of the 120** customers ranked highest by a random forest left the service. I repeated the analysis with another split and documented how the results changed.
 
-I also identified **four customer segments** and built a support ticket classifier that scored **0.811 macro-F1** on unseen messages.
+I also identified **four customer segments** and classified support requests by topic, keeping duplicate messages in the same fold.
 
-[Churn model](https://github.com/ShakenbaevD/Shakenbayev_ML_task_6/blob/main/part_a.py) · [Segmentation](https://github.com/ShakenbaevD/Shakenbayev_ML_task_6/blob/main/part_b.py) · [Text classification](https://github.com/ShakenbaevD/Shakenbayev_ML_task_6/blob/main/part_c.py)
+[Churn model](https://github.com/ShakenbaevD/telecom-customer-analytics/blob/main/part_a.py) · [Segmentation](https://github.com/ShakenbaevD/telecom-customer-analytics/blob/main/part_b.py) · [Text classification](https://github.com/ShakenbaevD/telecom-customer-analytics/blob/main/part_c.py)
+
+### [Bank marketing prediction](https://github.com/ShakenbaevD/bank-marketing-prediction)
+
+**Who makes the shortlist when a team can call only 10% of clients?** My model placed 330 of 742 subscribers in the top 659 positions on a 6,588-client holdout. That is **4.45× the subscription rate** of a random selection in expectation.
+
+### [Almaty housing analysis](https://github.com/ShakenbaevD/almaty-housing-analysis)
+
+**How much do asking prices vary by district?** I cleaned **1,080 apartment listings** across eight districts. The median asking price per square metre in Medeu was 2.28 times that in Nauryzbay. I also compared two ways to estimate missing ceiling heights.
 
 ## Tech stack
 
