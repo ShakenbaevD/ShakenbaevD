@@ -2,33 +2,43 @@
 
 ### Hi, I'm Diyar 👋
 
-I'm a third-year Statistics and Data Science student at **Narxoz University**. I use machine learning and statistical modeling to study how people interact with products, from the videos they finish to the services they leave. I'm currently exploring deep learning and big data management.
+I'm a third-year Statistics and Data Science student at **Narxoz University** in Almaty, Kazakhstan. I use Python and SQL to analyze product experiments, build predictive models and design databases. I like to check whether a result holds up when I change the sample or account for differences between groups.
 
 [LinkedIn](https://www.linkedin.com/in/diyar-shakenbayev-8805b2418/) · [GitHub repositories](https://github.com/ShakenbaevD?tab=repositories)
 
 ## Featured projects
 
+### [Delivery A/B test](https://github.com/ShakenbaevD/delivery-ab-testing)
+
+**Should we change how couriers are assigned?** Ibrakhim Olzhabai and I analyzed **2,774 orders from 719 customers**. I found that web users, who waited longer for deliveries, were three times as common in the control group. After I adjusted for device type, the estimated time saving fell from **4.05 minutes to 20 seconds** per delivery. We recommended keeping the current rule and checking the assignment logs.
+
+[Analysis notebook](https://github.com/ShakenbaevD/delivery-ab-testing/blob/main/notebooks/dispatch_analysis.ipynb) · [Results chart](https://github.com/ShakenbaevD/delivery-ab-testing/blob/main/reports/decision.png)
+
 ### [Video recommendation research](https://github.com/ShakenbaevD/kuairand-exposure-completion)
 
 **How often do viewers finish a recommended video?** Azamat Zhumanov and I analyzed **6.17 million views** from KuaiRand-1K. Viewers watched at least 90% of the video in **19.35%** of personalized views and **4.08%** of random views. We used logistic regression and bootstrap confidence intervals to study the association.
 
-[Read our paper](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/paper/paper_final.pdf) · [Explore the results](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/data/processed/metrics_summary.csv) · [Reproduce the analysis](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/run_all.py)
+[Research paper](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/paper/paper_final.pdf) · [Results](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/data/processed/metrics_summary.csv) · [Reproduce the analysis](https://github.com/ShakenbaevD/kuairand-exposure-completion/blob/main/run_all.py)
 
-### [Customer churn prediction and segmentation](https://github.com/ShakenbaevD/telecom-customer-analytics)
+### [Life expectancy across 171 countries](https://github.com/ShakenbaevD/global-life-expectancy-analysis)
 
-**Which customers should a retention team contact first?** In my original analysis, **62 of the 120** customers ranked highest by a random forest left the service. I repeated the analysis with another split and documented how the results changed.
+**Where did our regression model struggle?** Zeinep Egemkul, Azamat Zhumanov and I compared seven models. I flagged unusually low adult mortality values and checked predictions on 43 held-out countries. Our selected model’s root mean squared error was **4.83 years** for the eight flagged countries and **2.23 years** for the other 35.
 
-I also identified **four customer segments** and classified support requests by topic, keeping duplicate messages in the same fold.
+[Research paper](https://github.com/ShakenbaevD/global-life-expectancy-analysis/blob/main/reports/research-paper.pdf) · [Analysis notebook](https://github.com/ShakenbaevD/global-life-expectancy-analysis/blob/main/code/analysis.ipynb) · [Offline map](https://github.com/ShakenbaevD/global-life-expectancy-analysis/blob/main/reports/Life-Expectancy-Map.html)
 
-[Churn model](https://github.com/ShakenbaevD/telecom-customer-analytics/blob/main/part_a.py) · [Segmentation](https://github.com/ShakenbaevD/telecom-customer-analytics/blob/main/part_b.py) · [Text classification](https://github.com/ShakenbaevD/telecom-customer-analytics/blob/main/part_c.py)
+### [QazaqCine · Cinema booking and sales analytics](https://github.com/ShakenbaevD/qazaqcine-cinema-management)
 
-### [Bank marketing prediction](https://github.com/ShakenbaevD/bank-marketing-prediction)
+**What happens when eight people try to book the same seat at once?** I built a PostgreSQL and Flask booking system with a 3D seat preview and a sales dashboard. A unique index prevents double bookings. In a test with eight simultaneous requests, **exactly one reservation succeeded**.
 
-**Who makes the shortlist when a team can call only 10% of clients?** My model placed 330 of 742 subscribers in the top 659 positions on a 6,588-client holdout. That is **4.45× the subscription rate** of a random selection in expectation.
+[Booking demo](https://github.com/ShakenbaevD/qazaqcine-cinema-management/blob/main/docs/demo.md) · [Database diagram](https://github.com/ShakenbaevD/qazaqcine-cinema-management/blob/main/docs/images/schema.png) · [Concurrency test](https://github.com/ShakenbaevD/qazaqcine-cinema-management/blob/main/tests/test_booking.py)
 
-### [Almaty housing analysis](https://github.com/ShakenbaevD/almaty-housing-analysis)
+## More projects
 
-**How much do asking prices vary by district?** I cleaned **1,080 apartment listings** across eight districts. The median asking price per square metre in Medeu was 2.28 times that in Nauryzbay. I also compared two ways to estimate missing ceiling heights.
+| Project | What I found |
+| --- | --- |
+| [Telecom customer analytics](https://github.com/ShakenbaevD/telecom-customer-analytics) | **62 of the 120** customers my random forest ranked at highest risk left the service. I also identified four customer segments and classified support tickets by topic. [Evaluation](https://github.com/ShakenbaevD/telecom-customer-analytics/blob/main/REPORT.md) |
+| [Bank marketing prediction](https://github.com/ShakenbaevD/bank-marketing-prediction) | With a contact budget of **10%**, my model identified **330 of 742** subscribers in a holdout of 6,588 clients. [Evaluation](https://github.com/ShakenbaevD/bank-marketing-prediction/blob/main/REPORT.md) |
+| [Almaty housing analysis](https://github.com/ShakenbaevD/almaty-housing-analysis) | Across **1,080 listings** in eight districts, the median asking price per square metre in Medeu was **2.28 times** the median in Nauryzbay. [Notebook](https://github.com/ShakenbaevD/almaty-housing-analysis/blob/main/shakenbayev_ML_task_1.ipynb) |
 
 ## Tech stack
 
@@ -36,7 +46,7 @@ I also identified **four customer segments** and classified support requests by 
 
 | Area | Tools |
 | --- | --- |
-| Programming and databases | Python, SQL, PostgreSQL |
+| Programming and databases | Python, SQL, PostgreSQL, PL/pgSQL |
 | Analysis and visualization | pandas, NumPy, SciPy, Matplotlib, Seaborn |
-| Machine learning | scikit-learn |
-| Development | Git, GitHub, Jupyter, VS Code |
+| Statistics and machine learning | statsmodels, scikit-learn |
+| Development | Flask, Git, GitHub, Jupyter, VS Code |
