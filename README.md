@@ -2,11 +2,17 @@
 
 ### Hi, I'm Diyar 👋
 
-I'm a third-year Statistics and Data Science student at **Narxoz University** in Almaty, Kazakhstan. I use Python and SQL to analyze product experiments, build predictive models and design databases. I like to check whether a result holds up when I change the sample or account for differences between groups.
+I'm a third-year Statistics and Data Science student at **Narxoz University** in Almaty, Kazakhstan. I use **Python and SQL** to analyze product experiments and build predictive models. In **Power BI**, I build dashboards that let people explore the data and see how assumptions affect the results.
 
 [LinkedIn](https://www.linkedin.com/in/diyar-shakenbayev-8805b2418/) · [GitHub repositories](https://github.com/ShakenbaevD?tab=repositories)
 
 ## Featured projects
+
+### [Nike Sales Analysis · Power BI and Python](https://github.com/ShakenbaevD/nike-sales-analysis)
+
+**Should a retailer cut discounts on basketball products?** I used Python to prepare **1,367 orders** from a synthetic retail dataset and built a Power BI report with **15 DAX measures**. Only 92 of 295 basketball orders had a recorded discount. In those orders, the correlation between discount and profit was weak (r = 0.055), so I recommended testing a smaller discount before changing the policy.
+
+[Dashboard preview](https://github.com/ShakenbaevD/nike-sales-analysis/blob/main/results/overview.svg) · [Download the interactive dashboard](https://github.com/ShakenbaevD/nike-sales-analysis/raw/refs/heads/main/dashboard.html) · [Power BI project](https://github.com/ShakenbaevD/nike-sales-analysis/tree/main/powerbi)
 
 ### [Delivery A/B test](https://github.com/ShakenbaevD/delivery-ab-testing)
 
@@ -47,6 +53,7 @@ I'm a third-year Statistics and Data Science student at **Narxoz University** in
 | Area | Tools |
 | --- | --- |
 | Programming and databases | Python, SQL, PostgreSQL, PL/pgSQL |
+| Business intelligence | Power BI, DAX, Power Query, star schema modeling |
 | Analysis and visualization | pandas, NumPy, SciPy, Matplotlib, Seaborn |
 | Statistics and machine learning | statsmodels, scikit-learn |
 | Development | Flask, Git, GitHub, Jupyter, VS Code |
