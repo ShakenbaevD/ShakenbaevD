@@ -46,14 +46,28 @@ I'm a third-year Statistics and Data Science student at **Narxoz University** in
 | [Bank marketing prediction](https://github.com/ShakenbaevD/bank-marketing-prediction) | With a contact budget of **10%**, my model identified **330 of 742** subscribers in a holdout of 6,588 clients. [Evaluation](https://github.com/ShakenbaevD/bank-marketing-prediction/blob/main/REPORT.md) |
 | [Almaty housing analysis](https://github.com/ShakenbaevD/almaty-housing-analysis) | Across **1,080 listings** in eight districts, the median asking price per square metre in Medeu was **2.28 times** the median in Nauryzbay. [Notebook](https://github.com/ShakenbaevD/almaty-housing-analysis/blob/main/shakenbayev_ML_task_1.ipynb) |
 
-## Tech stack
+## Technical skills
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="32" alt="Python" title="Python"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" height="32" alt="pandas" title="pandas"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" height="32" alt="NumPy" title="NumPy"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" height="32" alt="scikit-learn" title="scikit-learn"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" height="32" alt="Jupyter" title="Jupyter"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="32" alt="Git" title="Git">
 
-| Area | Tools |
+| Area | Tools and methods |
 | --- | --- |
 | Programming and databases | Python, SQL, PostgreSQL, PL/pgSQL |
 | Business intelligence | Power BI, DAX, Power Query, star schema modeling |
-| Analysis and visualization | pandas, NumPy, SciPy, Matplotlib, Seaborn |
-| Statistics and machine learning | statsmodels, scikit-learn |
-| Development | Flask, Git, GitHub, Jupyter, VS Code |
+| Data analysis | Microsoft Excel (Intermediate), pandas, NumPy, SciPy |
+| Visualization | Matplotlib, Seaborn, Power BI |
+| Statistical analysis | Hypothesis testing, A/B testing, bootstrap confidence intervals, regression, statsmodels |
+| Machine learning | Classification, clustering, cross-validation, scikit-learn |
+| Web development | Flask, HTML (Basic) |
+| Development tools | Git, GitHub, Jupyter, VS Code |
+
+## Mathematics and computer science
+
+Selected coursework at **Narxoz University**
+
+| Area | Coursework |
+| --- | --- |
+| Mathematics | Calculus I–IV, linear algebra and analytic geometry, discrete mathematics |
+| Probability and statistics | Probability theory, mathematical statistics, introductory and applied statistics, regression analysis |
+| Applied mathematics | Differential equations, numerical methods |
+| Algorithms and data structures | Trees and sorting algorithms in Python |
